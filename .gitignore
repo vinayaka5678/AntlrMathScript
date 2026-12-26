@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+target/
+backend/target/
+dist/
+frontend/dist/
+build/
+out/
+
+# Compiled binaries and archives
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Generated ANTLR artifacts (regenerated automatically by Maven)
+backend/target/generated-sources/
+*.interp
+*.tokens
+
+# IDE and editor caches
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
